@@ -1,0 +1,46 @@
+.box1 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  background: #4b4848;
+  height: 800px;
+  width: 20rem;
+  float: left;
+  text-align: center;
+}
+a {
+  color: #000;
+  text-decoration: none;
+  margin: auto;
+  /* padding: 10px; */
+  border-radius: 3%;
+  text-align: center;
+}
+li a:hover {
+  background: #000000;
+  color: #4b4848;
+}
+.box2 {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(45, 136, 136);
+  background: #000;
+  height: 800px;
+  width: 100rem;
+  align-items: center;
+  text-align: center;
+}
+img {
+  align-items: center;
+  border-radius: 70px;
+  border: 2px solid aqua;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  /* width: 50%; */
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+a:hover{
+    background: #00b8ef;;
+}
